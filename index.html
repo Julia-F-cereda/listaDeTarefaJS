@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="Box-geral">
+    <head>
+        <H1>Lista de tarefas</H1>
+    </head>
+    <main class="Box">
+        <form class="Box-form">
+            <label class="tarefa-label"id="tarefa-label">Escreva sua tarefa:</label>
+            <input class="tarefa-input"id="tarefa-input" placeholder="Ex: treinar"></input>
+            <button type="button" id="bt-enviar" class="bt-enviar"onclick=adiconarTarefa()>Inserir Tarefa</button>
+        </form>
+
+        <div class="mensagem">
+            <p class="mensagem"></p>
+        </div>
+
+        <ul class="Lista"></ul>
+    </main>
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>
